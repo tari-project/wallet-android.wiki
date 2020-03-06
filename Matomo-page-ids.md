@@ -11,7 +11,7 @@ We can omit the title if screen name is enough.
 
 | Screen                                  | Title                                    | Description               |
 |:--------------------------------------- |:---------------------------------------- |:--------------------------|
-| `/introduction`                         | Introduction                             | Screen w/ the purple orb. |
+| `/onboarding/introduction`              | Onboarding - Introduction                | Screen w/ the purple orb. |
 | `/onboarding/create_wallet`             | Onboarding - Create Wallet               |                           |
 | `/onboarding/create_emoji_id`           | Onboarding - Create Emoji Id             |                           |
 | `/onboarding/enable_local_auth`         | Onboarding - Enable Local Authentication |                           |
