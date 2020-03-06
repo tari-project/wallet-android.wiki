@@ -18,6 +18,7 @@ We can omit the title if screen name is enough.
 | `/onboarding/enable_push_notif`         | Onboarding - Enable Push Notifications   |                           |
 | `/local_auth`                           | Local Authentication                     |                           |
 | `/home`                                 | Home - Transaction List                  |                           |
+| `/home/profile`                         | Profile - Wallet Info                    |                           |
 | `/home/tx_details`                      | Transaction Details                      |                           |
 | `/home/send_tari/add_recipient`         | Send Tari - Add Recipient                |                           |
 | `/home/send_tari/add_recipient/qr_scan` | Send Tari - Add Recipient - Scan QR Code |                           |
