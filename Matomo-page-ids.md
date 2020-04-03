@@ -24,4 +24,4 @@ We can omit the title if screen name is enough.
 | `/home/send_tari/add_recipient/qr_scan` | Send Tari - Add Recipient - Scan QR Code |                           |
 | `/home/send_tari/add_amount`            | Send Tari - Add Amount                   |                           |
 | `/home/send_tari/add_note`              | Send Tari - Add Note                     |                           |
-| `/home/send_tari/successful`            | Send Tari - Successful                   |                           | 
+| `/home/send_tari/finalize`              | Send Tari - Finalize                     |                           | 
