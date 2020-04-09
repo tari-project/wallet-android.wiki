@@ -1,18 +1,14 @@
 Below is a proposal for Matomo event tracking and corresponding parameters for the Tari Wallet MVP.
 
+Below is a proposal for Matomo event tracking and corresponding parameters for the Tari Wallet MVP.
+
 | Description                                  | Title                                    | Parameters               |
 |:--------------------------------------- |:---------------------------------------- |:--------------------------|
-| `/onboarding/introduction`              | Onboarding - Introduction                | Screen w/ the purple orb. |
-| `/onboarding/create_wallet`             | Onboarding - Create Wallet               |                           |
-| `/onboarding/create_emoji_id`           | Onboarding - Create Emoji Id             |                           |
-| `/onboarding/enable_local_auth`         | Onboarding - Enable Local Authentication |                           |
-| `/onboarding/enable_push_notif`         | Onboarding - Enable Push Notifications   |                           |
-| `/local_auth`                           | Local Authentication                     |                           |
-| `/home`                                 | Home - Transaction List                  |                           |
-| `/home/profile`                         | Profile - Wallet Info                    |                           |
-| `/home/tx_details`                      | Transaction Details                      |                           |
-| `/home/send_tari/add_recipient`         | Send Tari - Add Recipient                |                           |
-| `/home/send_tari/add_recipient/qr_scan` | Send Tari - Add Recipient - Scan QR Code |                           |
-| `/home/send_tari/add_amount`            | Send Tari - Add Amount                   |                           |
-| `/home/send_tari/add_note`              | Send Tari - Add Note                     |                           |
-| `/home/send_tari/finalize`              | Send Tari - Finalize                     |                           | 
+|User completes "Slide to Send" on Notes screen | Transaction Initiated                ||
+|User's transaction is "stored" after discovery times out|Transaction Stored|
+|User's transaction fails - Base Node issue|Transaction Failed - Node Issue||
+|User's transaction fails - Tor issue|Transaction Failed - Tor Issue||
+|User's transaction accepted during initial 20-second discovery period|Transaction Accepted - Syncronous||
+|User's transaction accepted after 20-second discovery period expires|Transaction Accepted - Stored and Forwarded||
+|User's transaction is broadcast to the mempool|Transaction Broadcast||
+|User's transaction is complete (mined)|Transaction Complete||
