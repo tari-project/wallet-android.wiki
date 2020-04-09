@@ -1,7 +1,5 @@
 Below is a proposal for Matomo event tracking and corresponding parameters for the Tari Wallet MVP.
 
-Below is a proposal for Matomo event tracking and corresponding parameters for the Tari Wallet MVP.
-
 | Description                                  | Title                                    | Parameters               |
 |:--------------------------------------- |:---------------------------------------- |:--------------------------|
 |User completes "Slide to Send" on Notes screen | Transaction Initiated                ||
